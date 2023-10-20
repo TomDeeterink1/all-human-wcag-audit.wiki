@@ -17,5 +17,7 @@ Site scoort erg slecht op het onderdeel van keyboard tests, vooral de links werk
 ### screenreader test
 De site scoort goed in de screenreader test. Natuurlijk zijn er enkele verbeteringen, zoals het goed benoemen van alt texten. Maar over het algemeen scoort de website goed. De site is goed door te klikken en "tabben" met een screenreader.
 ### interactive elements test
+De meeste interactieve elementen op deze site zijn minder goed geoptimaliseerd voor screenreaders, deze werken tevens ook minder goed met de tab functie. Wel zijn de buttons en carousel buttons zeer duidelijk uitgebeeld. Waardoor mensen met een lichte beperking dit ook makkelijk begrijpen.
 
 ### headings and landmarks
+Headings zijn goed gebruikt, soms in de volgorde iets minder. Maar dit moet geen groot probleem vormen voor screenreaders etc. Voorderest zijn de gebruikte elementen (nav, div etc) goed en logisch gebruikt.
