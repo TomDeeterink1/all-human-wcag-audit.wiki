@@ -13,3 +13,5 @@ De test heeft een uiteindelijke score van 87% gehaald. Dit is in de meeste geval
     **Oplossing:** Zorg ervoor dat je <a> elementen altijd een ALT text hebben.
 ## Handmatige test
 ### Keyboard test
+Site scoort erg slecht op het onderdeel van keyboard tests, vooral de links werken wel. Maar de rest van de site is eigenlijk bijna niet bereikbaar met een keyboard. Wel zijn de buttons met ::focus ge-highlight, dit is een pluspunt.
+### screenreader test
