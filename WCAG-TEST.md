@@ -6,5 +6,8 @@ https://ewdr.com/
 
 De test heeft een uiteindelijke score van 87% gehaald. Dit is in de meeste gevallen zeker niet genoeg voor de meeste gebruikers.
 * Sommige elementen hebben niet de juiste naam, waardoor deze niet opgenomen worden door bijvoorbeeld screenreaders
+  **Oplossing:** Zorg ervoor dat een <div> altijd afgesloten wordt met een </div>, dit geld voor alle elementen.
 * Heading elementen staan niet in chronologische volgorde, dit is meestal geen groot probleem. Maar kan zeker verbeterd worden.
+   **Oplossing:** Zorg ervoor dat je H1, H2, H3 ,H4 zoveel mogelijk in chronologische volgorde staan. dus niet: H4,h2,h3,h1.
 * Links hebben in sommige gevallen geen ALT text bij zich, hierdoor kunnen screenreaders niet goed uitleggen waar de link heengaat.
+    **Oplossing:** Zorg ervoor dat je <a> elementen altijd een ALT text hebben.
