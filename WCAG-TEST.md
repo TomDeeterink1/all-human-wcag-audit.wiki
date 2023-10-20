@@ -12,3 +12,4 @@ De test heeft een uiteindelijke score van 87% gehaald. Dit is in de meeste geval
 * Links hebben in sommige gevallen geen ALT text bij zich, hierdoor kunnen screenreaders niet goed uitleggen waar de link heengaat.
     **Oplossing:** Zorg ervoor dat je <a> elementen altijd een ALT text hebben.
 ## Handmatige test
+### Keyboard test
