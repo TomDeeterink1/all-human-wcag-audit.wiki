@@ -15,3 +15,5 @@ De test heeft een uiteindelijke score van 87% gehaald. Dit is in de meeste geval
 ### Keyboard test
 Site scoort erg slecht op het onderdeel van keyboard tests, vooral de links werken wel. Maar de rest van de site is eigenlijk bijna niet bereikbaar met een keyboard. Wel zijn de buttons met ::focus ge-highlight, dit is een pluspunt.
 ### screenreader test
+De site scoort goed in de screenreader test. Natuurlijk zijn er enkele verbeteringen, zoals het goed benoemen van alt texten. Maar over het algemeen scoort de website goed. De site is goed door te klikken en "tabben" met een screenreader.
+### interactive elements test
